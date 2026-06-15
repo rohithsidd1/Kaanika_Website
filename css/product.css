@@ -1,0 +1,254 @@
+/* ============================================================
+   KAANIKA — Product detail page (PDP)
+   Reuses the design tokens from styles.css. Faithful re-build
+   of the reference single-product layout, in Kaanika's brand.
+   ============================================================ */
+
+.pdp-body {
+  background:
+    radial-gradient(120% 80% at 88% -10%, var(--cream-200) 0%, rgba(254, 246, 216, 0) 46%),
+    radial-gradient(90% 60% at 6% 4%, #fbfbfc 0%, rgba(251, 251, 252, 0) 55%),
+    var(--paper);
+  min-height: 100vh;
+}
+
+/* The header reuses the shared site nav (.nav / .nav__inner / .nav__links /
+   .nav__actions / .nav__toggle / .nav__mobile) from styles.css — brand left,
+   links centred, "Enquiry now" right — so it stays identical to the home page. */
+
+/* ============================================================
+   PDP shell
+   ============================================================ */
+.pdp { position: relative; padding-top: clamp(6px, 1.2vw, 16px); padding-bottom: clamp(40px, 6vw, 80px); overflow: hidden; }
+.pdp__halo {
+  position: absolute; top: -420px; left: 50%; transform: translateX(-50%);
+  width: 540px; height: 540px; border-radius: 50%;
+  border: 1px solid var(--line-soft); pointer-events: none; z-index: 0;
+}
+.pdp .container { position: relative; z-index: 1; }
+
+.pdp__grid {
+  display: grid; align-items: start;
+  grid-template-columns: minmax(220px, .95fr) minmax(360px, 1.3fr) minmax(240px, .92fr);
+  grid-template-areas: "info stage detail";
+  gap: clamp(18px, 3vw, 52px);
+  padding-block: clamp(4px, 1vw, 14px);
+}
+
+/* ============================================================
+   LEFT · headline + buy
+   ============================================================ */
+.pinfo { grid-area: info; }
+.pinfo__cat { font-size: .76rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--maroon); margin-bottom: 1.1rem; }
+.pinfo__title {
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(2.5rem, 5.4vw, 4.6rem); line-height: .96; letter-spacing: -.01em; color: var(--ink);
+}
+.pinfo__price { font-family: var(--display); font-weight: 400; font-size: clamp(1.9rem, 3.4vw, 2.9rem); color: var(--ink); margin-top: clamp(1.2rem, 2.4vw, 2rem); }
+.pinfo__unit { font-family: var(--sans); font-weight: 500; font-size: .95rem; color: var(--ink-soft); }
+.pinfo__tagline { margin-top: 1.1rem; max-width: 32ch; font-size: 1.02rem; line-height: 1.55; color: var(--ink-soft); }
+
+/* ---- enquiry form (replaces add-to-cart) ---- */
+.enquiry { margin-top: clamp(1.6rem, 2.6vw, 2.2rem); display: flex; flex-direction: column; gap: 16px; max-width: 360px; text-align: left; }
+.enquiry__field { display: flex; flex-direction: column; gap: .5rem; }
+.enquiry__label { font-size: .82rem; font-weight: 600; letter-spacing: .03em; color: var(--ink); }
+.qty { display: inline-flex; align-items: center; align-self: flex-start; border: 1.6px solid var(--line); border-radius: 999px; background: var(--white); overflow: hidden; }
+.qty__btn { width: 46px; height: 52px; border: 0; background: none; cursor: pointer; font-size: 1.5rem; line-height: 1; color: var(--maroon); display: grid; place-items: center; transition: background .2s; }
+.qty__btn:hover { background: rgba(118, 21, 32, .08); }
+.qty__btn:active { background: rgba(118, 21, 32, .16); }
+.qty__input { width: 74px; height: 52px; border: 0; text-align: center; background: none; font-family: var(--sans); font-size: 1.05rem; font-weight: 700; color: var(--ink); -moz-appearance: textfield; appearance: textfield; }
+.qty__input::-webkit-outer-spin-button, .qty__input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.qty__input:focus { outline: none; }
+.enquiry__phone {
+  height: 54px; padding: 0 18px; border: 1.6px solid var(--line); border-radius: 14px; background: var(--white);
+  font-family: var(--sans); font-size: 1rem; color: var(--ink); transition: border-color .2s, box-shadow .2s;
+}
+.enquiry__phone::placeholder { color: var(--ink-soft); opacity: .7; }
+.enquiry__phone:focus { outline: none; border-color: var(--maroon); box-shadow: 0 0 0 3px rgba(118, 21, 32, .12); }
+.enquiry__phone.is-invalid { border-color: #c0392b; box-shadow: 0 0 0 3px rgba(192, 57, 43, .14); }
+.enquiry__actions { display: flex; align-items: center; gap: 12px; margin-top: 2px; }
+.enquiry__submit { flex: 1; height: 56px; padding: 0 1.4em; font-size: 1rem; border-radius: 999px; }
+.enquiry__submit.is-sent { background: var(--maroon-700); }
+.enquiry__note { font-size: .82rem; line-height: 1.5; color: var(--ink-soft); }
+
+/* ============================================================
+   CENTRE · the stage
+   ============================================================ */
+.pstage {
+  grid-area: stage; position: relative; display: grid; place-items: center;
+  min-height: clamp(400px, 44vw, 540px); isolation: isolate;
+  margin-top: clamp(24px, 5vw, 96px);  /* sit a touch below the title, not hugging the top */
+}
+.pstage__arch {
+  position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); z-index: -1;
+  width: min(86%, 460px); height: 86%;
+  border-radius: 999px 999px 28px 28px;
+  background: linear-gradient(180deg, #e7e4e6 0%, #dfe3e4 100%);
+}
+
+.pstage__img {
+  position: relative; z-index: 2; width: auto; max-width: 82%;
+  height: clamp(360px, 44vw, 560px); object-fit: contain;
+  filter: drop-shadow(0 40px 50px rgba(40, 8, 14, .28));
+  animation: pfloat 6s ease-in-out infinite;
+  transition: opacity .35s var(--ease);
+}
+@keyframes pfloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+
+/* prev / next */
+.pnav-arrows { position: absolute; top: 8px; right: 4px; display: flex; gap: 10px; z-index: 4; }
+.parrow {
+  width: 46px; height: 46px; border-radius: 50%; cursor: pointer; display: grid; place-items: center;
+  border: 1.5px solid var(--line); background: rgba(255, 255, 255, .8); color: var(--ink);
+  transition: background .2s, color .2s, border-color .2s, transform .15s var(--ease);
+}
+.parrow:hover { background: var(--maroon); color: var(--cream); border-color: var(--maroon); }
+.parrow:active { transform: scale(.9); }
+
+/* floating social-proof cards */
+.pcard {
+  position: absolute; z-index: 5; display: flex; align-items: center; gap: 10px;
+  background: var(--white); border-radius: 999px; padding: 9px 16px 9px 9px;
+  box-shadow: 0 22px 44px -22px rgba(40, 8, 14, .42); border: 1px solid var(--line-soft);
+  max-width: 240px;
+}
+.pcard figcaption { font-size: .82rem; line-height: 1.25; color: var(--ink-soft); }
+.pcard figcaption b { color: var(--ink); font-weight: 700; }
+.pcard__avatar {
+  width: 38px; height: 38px; flex: none; border-radius: 50%; display: grid; place-items: center;
+  background: linear-gradient(150deg, var(--maroon-600), var(--maroon-700)); color: var(--cream);
+  font-weight: 700; font-size: 1rem;
+}
+.pcard__avatar::before { content: attr(data-letter); }
+.pcard__badge { position: absolute; top: -7px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--white); }
+.pcard__badge--like { right: -6px; background: #ec4659; color: #fff; }
+.pcard__badge--lock { right: -6px; background: var(--cream); color: var(--maroon-700); }
+.pcard--liked { top: 18%; right: -3%; animation: pfloat 5.5s ease-in-out infinite; }
+.pcard--bought { bottom: 19%; left: -5%; animation: pfloat 6.5s ease-in-out .4s infinite; }
+
+/* scroll-down */
+.pscroll {
+  position: absolute; bottom: 4%; left: 50%; transform: translateX(-50%); z-index: 4;
+  width: 62px; height: 62px; border-radius: 50%; cursor: pointer; display: grid; place-items: center;
+  border: 1.5px solid var(--line); background: rgba(255, 255, 255, .85); color: var(--maroon);
+  transition: background .2s, color .2s, transform .2s var(--ease);
+}
+.pscroll:hover { background: var(--maroon); color: var(--cream); transform: translateX(-50%) translateY(4px); }
+
+/* ============================================================
+   RIGHT · accordion
+   ============================================================ */
+.pdetail { grid-area: detail; }
+.pacc { border-bottom: 1px solid var(--line-soft); }
+.pacc:first-child { border-top: 1px solid var(--line-soft); }
+.pacc__head {
+  width: 100%; background: none; border: 0; cursor: pointer; text-align: left;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: clamp(18px, 2vw, 24px) 2px; font-family: var(--display); font-weight: 400;
+  font-size: clamp(1.15rem, 1.7vw, 1.45rem); letter-spacing: .005em; color: var(--ink);
+}
+.pacc__head:hover { color: var(--maroon); }
+.pacc__sign { position: relative; flex: none; width: 18px; height: 18px; }
+.pacc__sign::before, .pacc__sign::after { content: ""; position: absolute; inset: 0; margin: auto; background: var(--maroon); border-radius: 2px; transition: transform .3s var(--ease); }
+.pacc__sign::before { width: 100%; height: 2.2px; }
+.pacc__sign::after { width: 2.2px; height: 100%; }
+.pacc.is-open .pacc__sign::after { transform: scaleY(0); }
+.pacc__panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s var(--ease); }
+.pacc.is-open .pacc__panel { grid-template-rows: 1fr; }
+.pacc__inner { overflow: hidden; min-height: 0; }
+.pacc__panel p { padding-bottom: clamp(18px, 2vw, 24px); font-size: .98rem; line-height: 1.62; color: var(--ink-soft); }
+.pacc__list { padding-bottom: clamp(18px, 2vw, 24px); display: flex; flex-direction: column; gap: .65rem; }
+.pacc__list li { position: relative; padding-left: 1.6rem; font-size: .98rem; color: var(--ink-soft); }
+.pacc__list li::before {
+  content: ""; position: absolute; left: 0; top: .5em; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--maroon);
+}
+
+/* ============================================================
+   RELATED
+   ============================================================ */
+.prelated { padding: clamp(56px, 8vw, 110px) 0 clamp(20px, 3vw, 40px); }
+.prelated .section__head { margin-bottom: clamp(28px, 4vw, 48px); }
+.prelated__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.rel {
+  display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line-soft);
+  border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm);
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.rel:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.rel__media { height: 170px; background-color: #e7e4e6; background-size: cover; background-position: center; }
+.rel__body { flex: 1; padding: 18px 18px 20px; display: flex; flex-direction: column; gap: .25rem; }
+.rel__cat { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--maroon); }
+.rel__title { font-family: var(--display); font-weight: 400; font-size: 1.12rem; color: var(--ink); }
+.rel__row { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 12px; }
+.rel__price { font-weight: 700; color: var(--ink); }
+.rel__go { font-size: .85rem; font-weight: 600; color: var(--maroon); }
+
+/* ============================================================
+   TOAST
+   ============================================================ */
+.ptoast {
+  position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 140%);
+  z-index: 80; background: var(--ink); color: var(--paper);
+  padding: 13px 22px; border-radius: 999px; font-size: .92rem; font-weight: 600;
+  box-shadow: 0 20px 40px -16px rgba(0, 0, 0, .5); opacity: 0;
+  transition: transform .4s var(--ease), opacity .3s;
+}
+.ptoast.is-shown { transform: translate(-50%, 0); opacity: 1; }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1080px) {
+  .pdp__grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "stage stage" "info detail";
+    align-items: start; gap: clamp(24px, 4vw, 44px);
+  }
+  .pstage { min-height: clamp(400px, 56vw, 520px); margin-bottom: 8px; }
+  .pinfo__title { font-size: clamp(2.4rem, 6.6vw, 3.6rem); }
+}
+
+@media (max-width: 720px) {
+  /* The faint halo arc is a desktop accent — on phones it just reads as empty
+     space up top, so drop it and lead with a big, centred product image. */
+  .pdp__halo { display: none; }
+  .pdp { padding-top: 6px; }
+
+  .pdp__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "stage" "info" "detail";
+    gap: clamp(16px, 4vw, 28px); align-items: stretch;
+  }
+  .pinfo { text-align: center; }
+  .pinfo__tagline { margin-inline: auto; }
+  .enquiry { margin-inline: auto; }
+
+  /* image-led hero: large & centred, arch framing it, prev/next as a tidy
+     centred control below — no lonely top-right arrows, no empty top-left. */
+  .pstage { min-height: 0; margin-top: 2px; padding-bottom: 62px; }
+  .pstage__img { width: auto; height: auto; max-width: 86%; max-height: 58vh; }
+  .pstage__arch { width: min(82%, 372px); height: 78%; }
+  .pscroll { display: none; }
+  .pnav-arrows {
+    top: auto; right: auto; bottom: 0; left: 50%; transform: translateX(-50%);
+    gap: 18px;
+  }
+
+  .prelated__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  /* keep the hero clean — drop the floating social-proof cards that would crowd a phone */
+  .pcard { display: none; }
+  .pinfo__price { margin-top: 1.2rem; }
+}
+
+@media (max-width: 420px) {
+  .prelated__grid { grid-template-columns: 1fr; max-width: 360px; margin-inline: auto; }
+  .enquiry { max-width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pstage__img, .pcard { animation: none; }
+}

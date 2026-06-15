@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaanika — Curated Hampers & Bulk Gifting</title>
+  <meta name="description" content="Kaanika crafts premium curated hampers and bulk corporate gifts — thoughtfully assembled, perfectly segregated, and delivered at scale." />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Display: Cooper Black · Body: ITC Avant Garde Gothic (Jost = clean multi-weight fallback) -->
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/cooper-black" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Kaanika home">
+        <span class="brand__mark">
+          <img src="assets/logo.png" alt="" />
+        </span>
+        <span class="brand__name">Kaanika</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#how">How we work</a>
+        <a href="#collection">Collection</a>
+        <a href="#hampers">Occasions</a>
+        <a href="#return">Return gifts</a>
+        <a href="#about">What we do</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--outline">Enquiry now</a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" id="navMobile">
+      <a href="#how">How we work</a>
+      <a href="#collection">Collection</a>
+      <a href="#hampers">Occasions</a>
+      <a href="#return">Return gifts</a>
+      <a href="#about">What we do</a>
+      <a href="#contact" class="btn btn--solid">Enquiry now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow reveal">Curated gifting · segregated &amp; delivered at scale</p>
+        <h1 class="hero__title reveal">
+          your gifting,<br />beautifully bundled
+        </h1>
+        <p class="hero__sub reveal">
+          The joyful way to gift in bulk. Premium hampers, written gifts
+          and corporate kits — thoughtfully assembled, perfectly
+          segregated, and delivered to every door.
+        </p>
+
+        <!-- ============ BENTO (staggered single row) ============ -->
+        <div class="bento">
+          <!-- A · featured product (tall) -->
+          <article class="bcard bcard--photo bcard--tall reveal" style="background-image:url('assets/landingpage2.jpeg')">
+            <span class="bcard__flag">Signature</span>
+            <div class="bcard__cap">
+              <b>Royal Maroon Basket</b>
+              <small>Hand-curated wedding hamper</small>
+            </div>
+          </article>
+
+          <!-- B · photo -->
+          <article class="bcard bcard--photo reveal" style="background-image:url('assets/landingpage1.jpeg')">
+            <span class="photo__tag">Handpacked in-house</span>
+          </article>
+
+          <!-- C + D · stacked column (pill floats top, statement sits bottom) -->
+          <div class="bcol reveal">
+            <article class="bcard bcard--pill">
+              <a href="#collection" class="btn btn--solid btn--block">Browse collection</a>
+              <a href="https://wa.me/910000000000?text=Hi%20Kaanika%2C%20I%27d%20like%20to%20place%20an%20order." class="btn btn--outline btn--block" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </article>
+            <article class="bcard bcard--statement">
+              <p>Hand-finished,<br />down to the last ribbon.</p>
+            </article>
+          </div>
+
+          <!-- E · new this season (curated arrivals) -->
+          <article class="bcard bcard--curated reveal">
+            <header class="curated__head">
+              <p class="curated__label">New this season</p>
+              <a href="#collection" class="curated__all">View all →</a>
+            </header>
+            <a class="latest" href="#collection">
+              <span class="latest__thumb" style="background-image:url('assets/landingpage3.jpeg')"></span>
+              <span class="latest__detail"><b>Golden Bloom</b><small>Mehndi &amp; festivities</small></span>
+            </a>
+            <a class="latest" href="#collection">
+              <span class="latest__thumb" style="background-image:url('assets/landingpage4.jpeg')"></span>
+              <span class="latest__detail"><b>Woven Keepsake</b><small>Return gifts</small></span>
+            </a>
+            <a class="latest" href="#collection">
+              <span class="latest__thumb" style="background-image:url('assets/landingpage1.jpeg')"></span>
+              <span class="latest__detail"><b>Brass Heritage Tray</b><small>Festive gifting</small></span>
+            </a>
+          </article>
+
+          <!-- F · featured product (tall) -->
+          <article class="bcard bcard--photo bcard--tall reveal" style="background-image:url('assets/landingpage5.jpeg')">
+            <a class="bcard__view" href="#collection">View all →</a>
+            <div class="bcard__cap">
+              <b>The Celebration Tote</b>
+              <small>Hand-finished, made to order</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ HOW WE WORK ============ -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">How we work</p>
+          <h2 class="section__title">Four steps from idea to doorstep</h2>
+          <p class="section__lede">
+            We handle the entire journey — sourcing, assembly, segregation and
+            logistics — so your gifting feels effortless, at any volume.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Curate</h3>
+            <p>Pick a ready hamper or co-design one around your brand, budget and occasion.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Assemble</h3>
+            <p>Our studio hand-packs every box to a consistent, photo-perfect standard.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Segregate</h3>
+            <p>We sort by recipient, region or tier — labelled, manifested and ready to ship.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Deliver</h3>
+            <p>Tracked dispatch to one address or thousands, with live status on every parcel.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ COVERFLOW ============ -->
+    <section class="section collection" id="collection">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">The collection</p>
+          <h2 class="section__title">Explore our signature hampers</h2>
+          <p class="section__lede">Drag, swipe, scroll sideways or use your arrow keys to glide through the range.</p>
+        </div>
+      </div>
+
+      <div class="coverflow">
+        <div class="coverflow__viewport" id="cfViewport" tabindex="0" role="region"
+             aria-roledescription="carousel" aria-label="Hamper gallery">
+          <div class="coverflow__stage" id="cfStage"></div>
+        </div>
+
+        <div class="coverflow__controls">
+          <button class="coverflow__btn" id="cfPrev" type="button" aria-label="Previous hamper"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+          <div class="coverflow__dots" id="cfDots"></div>
+          <button class="coverflow__btn" id="cfNext" type="button" aria-label="Next hamper"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HAMPERS / OFFERINGS ============ -->
+    <section class="section section--alt" id="hampers">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">By occasion</p>
+          <h2 class="section__title">Hampers for every occasion</h2>
+        </div>
+
+        <div class="offerings">
+          <article class="offer offer--img reveal">
+            <div class="offer__media" style="background-image:url('assets/landingpage2.jpeg')"></div>
+            <div class="offer__body">
+              <h3>Festive hampers</h3>
+              <p>Diwali, New Year and seasonal edits in three signature tiers.</p>
+              <a href="#contact" class="link-arrow">View edit →</a>
+            </div>
+          </article>
+
+          <article class="offer offer--img reveal">
+            <div class="offer__media" style="background-image:url('assets/landingpage4.jpeg')"></div>
+            <div class="offer__body">
+              <h3>Corporate gifting</h3>
+              <p>On-brand kits for clients and teams, shipped in bulk with full tracking.</p>
+              <a href="#contact" class="link-arrow">View edit →</a>
+            </div>
+          </article>
+
+          <article class="offer offer--img reveal">
+            <div class="offer__media" style="background-image:url('assets/landingpage3.jpeg')"></div>
+            <div class="offer__body">
+              <h3>Wedding &amp; events</h3>
+              <p>Welcome boxes and return gifts, personalised at scale with handwritten notes.</p>
+              <a href="#contact" class="link-arrow">View edit →</a>
+            </div>
+          </article>
+
+          <article class="offer offer--accent reveal">
+            <span class="offer__icon" aria-hidden="true">✦</span>
+            <h3>Customise your own hamper</h3>
+            <p>Build a hamper your way — choose the pieces, packaging and budget, and we'll assemble it around your occasion.</p>
+            <a href="#contact" class="link-arrow link-arrow--light">Start building →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RETURN GIFTS ============ -->
+    <section class="section rgifts" id="return">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Return gifts</p>
+          <h2 class="section__title">Traditional return gifts, your way</h2>
+          <p class="section__lede">Handpicked Indian keepsakes for every guest — potlis, brass and more. Explore the collection and find the perfect keepsake for your celebration.</p>
+        </div>
+
+        <div class="rgrid">
+          <article class="rgift">
+            <div class="rgift__media" style="background-image:url('assets/landingpage2.jpeg')"></div>
+            <div class="rgift__body">
+              <h3>Embroidered Potli Pouches</h3>
+              <p>Silk potlis with pearl &amp; zari detailing.</p>
+              <a class="btn btn--solid btn--block" href="product.html?id=embroidered-potli-pouches">View now</a>
+            </div>
+          </article>
+
+          <article class="rgift">
+            <div class="rgift__media" style="background-image:url('assets/landingpage1.jpeg')"></div>
+            <div class="rgift__body">
+              <h3>Brass Heritage Pots</h3>
+              <p>Engraved brass urlis in a keepsake tray.</p>
+              <a class="btn btn--solid btn--block" href="product.html?id=brass-heritage-pots">View now</a>
+            </div>
+          </article>
+
+          <article class="rgift">
+            <div class="rgift__media" style="background-image:url('assets/landingpage4.jpeg')"></div>
+            <div class="rgift__body">
+              <h3>Woven Keepsake Baskets</h3>
+              <p>Handwoven baskets with brass &amp; florals.</p>
+              <a class="btn btn--solid btn--block" href="product.html?id=woven-keepsake-baskets">View now</a>
+            </div>
+          </article>
+
+          <article class="rgift rgift--accent">
+            <span class="rgift__icon" aria-hidden="true">✦</span>
+            <h3>Customise your own combo</h3>
+            <p>Mix potlis, brass and keepsakes into a combo that's all yours — your picks, your packaging, any quantity.</p>
+            <a class="btn btn--block rgift__cta" href="#contact">Start building →</a>
+          </article>
+        </div>
+
+        <div class="rgifts__more">
+          <a class="btn btn--outline" href="#contact">View all return gifts</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DO ============ -->
+    <section class="section wwd" id="about">
+      <div class="container">
+        <div class="wwd__head reveal">
+          <div class="wwd__intro">
+            <p class="eyebrow eyebrow--light">What we do</p>
+            <h2 class="wwd__title">One brief in.<br />Hundreds of perfect gifts out.</h2>
+          </div>
+          <div class="wwd__aside">
+            <p class="wwd__lede">Kaanika is a curated gifting studio — we source, hand-assemble and
+            personalise premium hampers, then segregate and deliver them on-brand and on-time.
+            From a single keepsake to thousands of boxes.</p>
+            <a href="#contact" class="wwd__link">Start your order <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <ol class="wwd__grid reveal">
+          <li class="wwd__item">
+            <span class="wwd__idx">01</span>
+            <h3>Curated hampers</h3>
+            <p>Festive, corporate, wedding &amp; return-gift edits in signature tiers.</p>
+          </li>
+          <li class="wwd__item">
+            <span class="wwd__idx">02</span>
+            <h3>Personalised at scale</h3>
+            <p>On-brand boxes, handwritten notes and bespoke kits for every recipient.</p>
+          </li>
+          <li class="wwd__item">
+            <span class="wwd__idx">03</span>
+            <h3>Sorted &amp; delivered</h3>
+            <p>Segregated by region and tier, tracked door-to-door across India.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (newsletter + nav + wordmark) ============ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top reveal">
+        <div class="footer__signup">
+          <h2 class="footer__cta">Let's bundle something beautiful.</h2>
+          <form class="footer__form" onsubmit="return false;">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" required />
+            <button type="submit">Get a quote</button>
+          </form>
+          <p class="footer__fine">Tell us your occasion and volume — we'll reply within two working days. Minimum order 10 units · Pan-India delivery.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="4.6"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.4 21v-7.3h2.45l.37-2.85H13.4V9.03c0-.82.23-1.38 1.41-1.38h1.5V5.1a20 20 0 0 0-2.2-.11c-2.17 0-3.66 1.32-3.66 3.76v2.1H8v2.85h2.45V21z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0zM3.4 8.4h3.6V21H3.4zM9.3 8.4h3.45v1.72h.05c.48-.9 1.65-1.85 3.4-1.85 3.64 0 4.3 2.4 4.3 5.5V21h-3.6v-5.4c0-1.3 0-2.95-1.8-2.95-1.8 0-2.07 1.4-2.07 2.85V21H9.3z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.9c-.23-.86-.9-1.53-1.76-1.76C18.27 5.7 12 5.7 12 5.7s-6.27 0-7.84.44c-.86.23-1.53.9-1.76 1.76C2 9.47 2 12 2 12s0 2.53.4 4.1c.23.86.9 1.53 1.76 1.76 1.57.44 7.84.44 7.84.44s6.27 0 7.84-.44a2.5 2.5 0 0 0 1.76-1.76C22 14.53 22 12 22 12s0-2.53-.4-4.1zM10 14.85v-5.7L14.8 12z"/></svg></a>
+          </div>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer">
+          <div class="footer__col">
+            <h4>Explore</h4>
+            <a href="#how">How we work</a>
+            <a href="#collection">Collection</a>
+            <a href="#hampers">Occasions</a>
+          </div>
+          <div class="footer__col">
+            <h4>Shop</h4>
+            <a href="#return">Return gifts</a>
+            <a href="#about">What we do</a>
+            <a class="is-accent" href="#contact">Get a quote</a>
+          </div>
+          <div class="footer__col">
+            <h4>Say hello</h4>
+            <a href="mailto:hello@kaanika.com">hello@kaanika.com</a>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__wordmark" aria-hidden="true">Kaanika</div>
+
+      <div class="footer__base">
+        <span>© 2026 Kaanika. All rights reserved.</span>
+        <span>Made with care, in India.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/coverflow.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaanika — Hamper</title>
+  <meta name="description" content="Explore a Kaanika curated hamper in detail — what's inside, the craft, and how we deliver it at scale." />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/cooper-black" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/product.css" />
+</head>
+<body class="pdp-body">
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html#top" aria-label="Kaanika home">
+        <span class="brand__mark"><img src="assets/logo.png" alt="" /></span>
+        <span class="brand__name">Kaanika</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#collection">Collection</a>
+        <a href="index.html#hampers">Occasions</a>
+        <a href="index.html#return">Return gifts</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--outline">Enquiry now</a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" id="navMobile">
+      <a href="index.html#collection">Collection</a>
+      <a href="index.html#hampers">Occasions</a>
+      <a href="index.html#return">Return gifts</a>
+      <a href="#contact" class="btn btn--solid">Enquiry now</a>
+    </div>
+  </header>
+
+  <main class="pdp" id="top">
+    <!-- a soft halo arc that bleeds up behind the nav, like the reference -->
+    <span class="pdp__halo" aria-hidden="true"></span>
+
+    <div class="container">
+      <div class="pdp__grid" id="pdpGrid">
+        <!-- ===== LEFT · headline + buy ===== -->
+        <section class="pinfo" aria-labelledby="pTitle">
+          <p class="pinfo__cat" id="pCat">Hamper</p>
+          <h1 class="pinfo__title" id="pTitle"></h1>
+
+          <p class="pinfo__price"><span id="pPrice">—</span> <span class="pinfo__unit">/ piece</span></p>
+          <p class="pinfo__tagline" id="pTagline"></p>
+
+          <form class="enquiry" id="enquiryForm" novalidate>
+            <div class="enquiry__field">
+              <label class="enquiry__label" for="qtyInput">Quantity (pieces)</label>
+              <div class="qty">
+                <button class="qty__btn" id="qtyMinus" type="button" aria-label="Decrease quantity">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <input class="qty__input" id="qtyInput" type="number" inputmode="numeric" min="10" step="10" value="10" aria-label="Quantity in pieces" />
+                <button class="qty__btn" id="qtyPlus" type="button" aria-label="Increase quantity">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><line x1="12" y1="5" x2="12" y2="19"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="enquiry__field">
+              <label class="enquiry__label" for="phoneInput">Your phone number</label>
+              <input class="enquiry__phone" id="phoneInput" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 00000 00000" />
+            </div>
+
+            <div class="enquiry__actions">
+              <button class="btn btn--solid enquiry__submit" id="enquireBtn" type="submit">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/></svg>
+                <span class="enquiry__label-text">Enquiry now</span>
+              </button>
+            </div>
+            <p class="enquiry__note">Minimum 10 pieces · Leave your number and we'll call you back within two working days.</p>
+          </form>
+        </section>
+
+        <!-- ===== CENTER · the hero stage ===== -->
+        <section class="pstage" aria-label="Hamper preview">
+          <span class="pstage__arch" aria-hidden="true"></span>
+
+          <img class="pstage__img" id="pHero" src="" alt="" />
+
+          <div class="pnav-arrows">
+            <button class="parrow" id="pPrev" type="button" aria-label="Previous hamper">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </button>
+            <button class="parrow" id="pNext" type="button" aria-label="Next hamper">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+
+          <!-- floating "social proof" cards -->
+          <figure class="pcard pcard--liked" id="cardLiked">
+            <span class="pcard__avatar" data-letter="A"></span>
+            <figcaption><b id="likedName">Aarohi</b> has liked this item</figcaption>
+            <span class="pcard__badge pcard__badge--like" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M12 20.5 4.2 12.9a4.6 4.6 0 0 1 6.5-6.5l1.3 1.3 1.3-1.3a4.6 4.6 0 1 1 6.5 6.5z"/></svg>
+            </span>
+          </figure>
+
+          <figure class="pcard pcard--bought" id="cardBought">
+            <span class="pcard__avatar" data-letter="M"></span>
+            <figcaption><b id="boughtName">Meera Iyer</b> just purchased</figcaption>
+            <span class="pcard__badge pcard__badge--lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            </span>
+          </figure>
+
+          <button class="pscroll" id="scrollMore" type="button" aria-label="See more details">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </button>
+        </section>
+
+        <!-- ===== RIGHT · accordion ===== -->
+        <section class="pdetail" aria-label="Hamper details">
+          <div class="pacc" id="accDescription">
+            <button class="pacc__head" type="button" aria-expanded="false">
+              <span>Description</span><span class="pacc__sign" aria-hidden="true"></span>
+            </button>
+            <div class="pacc__panel"><div class="pacc__inner"><p id="accDescriptionText"></p></div></div>
+          </div>
+
+          <div class="pacc is-open" id="accInside">
+            <button class="pacc__head" type="button" aria-expanded="true">
+              <span>What's inside</span><span class="pacc__sign" aria-hidden="true"></span>
+            </button>
+            <div class="pacc__panel"><div class="pacc__inner"><ul class="pacc__list" id="accInsideList"></ul></div></div>
+          </div>
+
+          <div class="pacc" id="accGifting">
+            <button class="pacc__head" type="button" aria-expanded="false">
+              <span>Gifting &amp; delivery</span><span class="pacc__sign" aria-hidden="true"></span>
+            </button>
+            <div class="pacc__panel"><div class="pacc__inner"><p id="accGiftingText"></p></div></div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===== related / scroll target ===== -->
+    <section class="prelated" id="more">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Keep exploring</p>
+          <h2 class="section__title">Complete the collection</h2>
+        </div>
+        <div class="prelated__grid" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top reveal is-visible">
+        <div class="footer__signup">
+          <h2 class="footer__cta">Let's bundle something beautiful.</h2>
+          <form class="footer__form" onsubmit="return false;">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" required />
+            <button type="submit">Get a quote</button>
+          </form>
+          <p class="footer__fine">Tell us your occasion and volume — we'll reply within two working days. Minimum order 10 units · Pan-India delivery.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <div class="footer__col">
+            <h4>Explore</h4>
+            <a href="index.html#how">How we work</a>
+            <a href="index.html#collection">Collection</a>
+            <a href="index.html#hampers">Occasions</a>
+          </div>
+          <div class="footer__col">
+            <h4>Shop</h4>
+            <a href="index.html#return">Return gifts</a>
+            <a href="index.html#about">What we do</a>
+            <a class="is-accent" href="index.html#contact">Get a quote</a>
+          </div>
+          <div class="footer__col">
+            <h4>Say hello</h4>
+            <a href="mailto:hello@kaanika.com">hello@kaanika.com</a>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__wordmark" aria-hidden="true">Kaanika</div>
+      <div class="footer__base">
+        <span>© 2026 Kaanika. All rights reserved.</span>
+        <span>Made with care, in India.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- toast for add-to-cart -->
+  <div class="ptoast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/product.js" defer></script>
+</body>
+</html>
